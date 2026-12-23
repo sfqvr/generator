@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "T": 1000,
+  "sigmas": [
+    1.0,
+    0.2
+  ],
+  "event": {
+    "type": "point",
+    "t": 500,
+    "source_channel": 1,
+    "intensity_k_sigma": 5,
+    "abs_amplitude": 1.0
+  }
+}
